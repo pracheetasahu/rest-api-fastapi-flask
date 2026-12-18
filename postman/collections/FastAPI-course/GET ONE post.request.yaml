@@ -1,0 +1,4 @@
+$kind: http-request
+url: http://127.0.0.1:8001/posts/10
+method: GET
+order: 3000

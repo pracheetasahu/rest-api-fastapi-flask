@@ -1,0 +1,13 @@
+$kind: http-request
+url: ""
+method: GET
+body:
+  type: json
+  content: "{\r
+
+    \    \"email\": \"chikki@gmail.com\",\r
+
+    \    \"password\": \"chikka\"\r
+
+    }"
+order: 7000

@@ -1,0 +1,17 @@
+$kind: http-request
+url: "{{URL}}vote "
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"post_id\" : 8,\r
+
+    \    \"dir\" : 1\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{JWT}}"
+order: 10000
